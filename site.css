@@ -361,6 +361,7 @@ details[open] > summary .disclosure-mark::before { content: "−"; }
 .credential-with-mark { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
 .cv-mark { display: block; max-inline-size: 100%; block-size: auto; }
 .cv-mark--at { inline-size: 3.75rem; }
+.cv-mark--foundation { inline-size: 9rem; }
 .cv-mark--member { inline-size: 13rem; margin-block-start: .75rem; }
 .cv-entry a { display: inline-flex; align-items: center; gap: .35rem; min-height: 2.75rem; color: var(--fresno-blue); font-weight: 800; }
 .pending { color: var(--muted); }
