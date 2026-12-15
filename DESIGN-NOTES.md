@@ -15,11 +15,13 @@ I generated the design system before building, using an academic CV and dark edi
 
 ## Portraits and featured media
 
-The cartoon portrait appears in the hero and the approved headshot appears in About. The Professor and AI Educator chapters use the supplied illustrations, and the Athletic Trainer chapter uses the blue AT mark on white. The featured tiles use local copies of the YouTube thumbnails and link directly to the videos. Teaching Resources pairs those tiles with links to the Orthopedic Assessment Methods blog. The proof strip shows 1.1M+ channel views.
+The cartoon portrait appears in the hero and the approved headshot appears in About. The Professor and Academic Technologist chapters use the supplied illustrations, and the Athletic Trainer chapter uses the blue AT mark on white. The featured tiles use local copies of the YouTube thumbnails and link directly to the videos. Teaching Resources pairs those tiles with links to the Orthopedic Assessment Methods blog. The proof strip shows 1.1M+ channel views.
+
+The Featured in strip uses locally stored grayscale wordmarks. The marks identify the existing outlets. [HuffPost](https://commons.wikimedia.org/wiki/File:HuffPost.svg), [USA Today](https://commons.wikimedia.org/wiki/File:USA_Today_(2020-01-29).svg), [ESPN](https://commons.wikimedia.org/wiki/File:ESPN_wordmark.svg), [Forbes](https://commons.wikimedia.org/wiki/File:Forbes_logo.svg), [Reuters](https://commons.wikimedia.org/wiki/File:Reuters_Logo.svg), [Fox News](https://commons.wikimedia.org/wiki/File:Fox_News_Channel_logo.svg), [UPI](https://commons.wikimedia.org/wiki/File:United_Press_International_(UPI)_logo.svg), [Health.com](https://www.health.com/), [SiriusXM](https://corporate.siriusxm.com/media-assets), [KVPR](https://www.kvpr.org/2021-10-27/kvpr-launches-new-logo-station-branding)
 
 ## CV filters
 
-The six CV disclosures show each section’s title, total entry count, and span of dated entries. Teaching starts open. Each section retains its own year filter, including an `Undated` option where applicable. Year spans include both endpoints. Jump links open their target sections. The native disclosures also work without JavaScript. Printing expands all six sections and shows all entries, regardless of screen filters.
+The homepage shows three highlights per section and links to the corresponding detail in `cv.html`. On the full CV page, all six sections start collapsed on a plain visit. A link to a particular section opens that section. Each section retains its own year filter, including an `Undated` option where applicable. Year spans include both endpoints. The native disclosures also work without JavaScript. Printing the full CV expands all six sections and shows all entries, regardless of screen filters.
 
 ## Pending content
 
