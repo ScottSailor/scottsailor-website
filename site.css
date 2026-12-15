@@ -316,6 +316,7 @@ details[open] > summary .disclosure-mark::before { content: "−"; }
 .cv-map a { position: relative; display: grid; align-items: center; grid-template-columns: auto minmax(0, 1fr) auto; gap: clamp(.45rem, 1.5vw, .9rem); min-height: 4.5rem; padding: .6rem .9rem; background: var(--white); border: 2px solid var(--white); color: var(--ink); font-size: clamp(1rem, 1.8vw, 1.2rem); font-weight: 800; text-decoration: none; }
 .cv-map a:is(:hover, :focus-visible) { border-color: var(--cardinal); color: var(--cardinal); }
 .cv-map a:focus-visible { outline-color: var(--white); }
+.cv-map-highlight { grid-column: 1 / -1; }
 .cv-map a:not(:last-child)::after { content: ""; position: absolute; top: 100%; left: 1.09rem; width: 1px; height: 1.1rem; background: var(--muted-light); pointer-events: none; }
 .map-node { display: block; width: .6rem; aspect-ratio: 1; border: 2px solid var(--cardinal); border-radius: 50%; }
 .cv-map a:is(:hover, :focus-visible) .map-node { background: var(--cardinal); }
@@ -328,6 +329,11 @@ details[open] > summary .disclosure-mark::before { content: "−"; }
 .cv-card .label { color: var(--cardinal); }
 .cv-card h4 { margin: 0; font-size: clamp(1.2rem, 2.1vw, 1.7rem); line-height: 1.15; letter-spacing: -.025em; }
 .cv-card p:not(.label) { color: var(--muted); }
+.academic-leadership .cv-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, max(16rem, 30%)), 1fr)); margin-block: 1.75rem 0; }
+.academic-leadership .cv-card { color: var(--ink); }
+.academic-leadership .cv-card h3 { font-size: clamp(1.2rem, 2.1vw, 1.7rem); line-height: 1.15; letter-spacing: -.025em; }
+.academic-leadership .cv-card p { font-family: var(--serif); }
+.academic-leadership-date { display: block; margin-block-start: .5rem; color: var(--muted); font-size: 1rem; font-weight: 500; line-height: 1.4; letter-spacing: normal; }
 .cv-more { color: var(--fresno-blue); }
 .cv-more:is(:hover, :focus-visible) { background: var(--fresno-blue); color: var(--white); outline-color: var(--fresno-blue); }
 .cv-page-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-block: 1.5rem; }
@@ -411,7 +417,7 @@ details[open] > summary .disclosure-mark::before { content: "−"; }
   .cv-map { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .media-grid { grid-template-columns: repeat(2, minmax(0, 22rem)); }
   .cv-map a:nth-child(n+5)::after { display: none; }
-  .cv-map a:nth-child(odd)::before { content: ""; position: absolute; left: 100%; top: 50%; width: 1.5rem; height: 1px; background: var(--muted-light); pointer-events: none; }
+  .cv-map a:nth-child(odd):not(:last-child)::before { content: ""; position: absolute; left: 100%; top: 50%; width: 1.5rem; height: 1px; background: var(--muted-light); pointer-events: none; }
   .cv-entry summary { grid-template-columns: minmax(0, 1fr) auto auto; }
   .cv-summary-meta { grid-column: 2; }
   .cv-entry summary .disclosure-mark { grid-column: 3; grid-row: 1; }
@@ -435,7 +441,7 @@ details[open] > summary .disclosure-mark::before { content: "−"; }
   .role--trainer .role-copy { grid-column: 2; grid-row: 1; }
   .cv-map { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .cv-map a:nth-child(n+4)::after { display: none; }
-  .cv-map a:nth-child(n)::before { content: ""; position: absolute; left: 100%; top: 50%; width: 1.5rem; height: 1px; background: var(--muted-light); pointer-events: none; }
+  .cv-map a:not(:last-child)::before { content: ""; position: absolute; left: 100%; top: 50%; width: 1.5rem; height: 1px; background: var(--muted-light); pointer-events: none; }
   .cv-map a:nth-child(3n)::before { display: none; }
   .resource-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
   .cv-group li { grid-template-columns: minmax(0, 1fr) minmax(0, 9rem); }
