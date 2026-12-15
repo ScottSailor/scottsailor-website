@@ -194,6 +194,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   color-scheme: light;
   --cardinal: #c41230;
   --fresno-blue: #13284c;
+  --blush: #f6afbb;
   --dark: #11141f;
   --ink: #141a28;
   --paper: #f5f2eb;
@@ -212,7 +213,8 @@ body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 va
 h1, h2, h3, h4, p, figure, dl, dd { margin: 0; }
 h1, h2, h3 { line-height: 1.04; }
 h4 { line-height: 1.2; }
-h2, h3 { text-wrap: balance; }
+h2, h3, h4 { text-wrap: balance; }
+p, li, dd { text-wrap: pretty; }
 a { color: inherit; text-underline-offset: .23em; }
 a, summary { cursor: pointer; }
 :focus-visible { outline: .18rem solid currentColor; outline-offset: .25rem; }
@@ -249,6 +251,9 @@ a, summary { cursor: pointer; }
 .hero h1 .given { margin-block-end: .16em; font-size: .62em; letter-spacing: -.052em; line-height: .94; }
 .identity { color: var(--muted-light); }
 .identity strong { color: var(--white); }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-block-start: 1.55rem; }
+.hero-actions .button { color: var(--white); }
+.hero-actions .button--primary { background: var(--cardinal); border-color: var(--cardinal); }
 .hero-roles { display: flex; flex-wrap: wrap; gap: .5rem; margin-block-start: 1.55rem; }
 .hero-roles a { display: inline-flex; align-items: center; justify-content: space-between; gap: .6rem; min-height: 2.75rem; padding: .45rem .7rem; border: 1px solid var(--light-line); color: var(--white); font-size: .875rem; font-weight: 700; text-decoration: none; }
 .hero-roles a:is(:hover, :focus-visible) { background: var(--white); color: var(--fresno-blue); outline-color: var(--white); }
@@ -296,7 +301,7 @@ details[open] > summary .disclosure-mark::before { content: "−"; }
 .role--trainer { --role-tone: var(--white); }
 .role-links { display: flex; flex-wrap: wrap; gap: .75rem; margin-block-start: .15rem; }
 .button { display: inline-flex; align-items: center; gap: .75rem; min-height: 2.75rem; border: 1px solid currentColor; padding: .55rem .85rem; font-weight: 800; text-decoration: none; }
-:is(.role, .footer, .resource-library-header) .button:is(:hover, :focus-visible) { background: var(--white); color: var(--fresno-blue); outline-color: var(--white); }
+:is(.hero, .role, .footer, .resource-library-header) .button:is(:hover, :focus-visible) { background: var(--white); color: var(--fresno-blue); outline-color: var(--white); }
 .role-art { width: min(100%, 25rem); height: clamp(9rem, 23vw, 19rem); justify-self: center; overflow: hidden; border: 1px solid currentColor; color: var(--role-tone, var(--muted-light)); }
 .role-art--portrait { container-type: size; }
 .role-art--portrait img { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; object-position: center var(--role-portrait-y); }
